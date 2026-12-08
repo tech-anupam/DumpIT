@@ -1,0 +1,7 @@
+-keepattributes *Annotation*
+-keep class kotlinx.serialization.** { *; }
+-keep class dev.dumpit.anupam.ui.navigation.DumpItRoute** { *; }
+-keep class dev.dumpit.anupam.domain.model.** { *; }
+-keep class dev.dumpit.anupam.data.ai.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

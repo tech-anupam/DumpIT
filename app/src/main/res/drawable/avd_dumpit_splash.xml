@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_dumpit_splash_vector">
+    <target
+        android:name="ring_group"
+        android:animation="@animator/splash_ring_scale" />
+    <target
+        android:name="pulse_ring"
+        android:animation="@animator/splash_ring_stroke" />
+    <target
+        android:name="mark_group"
+        android:animation="@animator/splash_scale" />
+    <target
+        android:name="spark_group"
+        android:animation="@animator/splash_spark_pop" />
+    <target
+        android:name="spark_mark"
+        android:animation="@animator/splash_fade_in" />
+    <target
+        android:name="arrow_stem"
+        android:animation="@animator/splash_fade_in" />
+</animated-vector>
