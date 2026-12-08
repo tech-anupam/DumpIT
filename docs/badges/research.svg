@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="30" viewBox="0 0 136 30" fill="none">
+  <rect x="0.75" y="0.75" width="134.5" height="28.5" rx="14.25" fill="#161113" stroke="#3E1E26" stroke-width="1.5"/>
+  <circle cx="15" cy="15" r="9" fill="#C9142F"/>
+  <path d="M15 9.5 L16.2 13.8 L20.5 15 L16.2 16.2 L15 20.5 L13.8 16.2 L9.5 15 L13.8 13.8 Z" fill="#FFFFFF"/>
+  <text x="79" y="19" text-anchor="middle" fill="#F6EDEF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">IDEA RESEARCH</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="30" viewBox="0 0 144 30" fill="none">
+  <rect x="0.75" y="0.75" width="142.5" height="28.5" rx="14.25" fill="#161113" stroke="#3E1E26" stroke-width="1.5"/>
+  <circle cx="15" cy="15" r="9" fill="#C9142F"/>
+  <g transform="translate(9.5, 9.5)" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.8 3.2h7.4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4.5l-2.3 1.6V4.2a1 1 0 0 1 1-1Z"/>
+    <line x1="4" y1="5.6" x2="7.5" y2="5.6"/>
+  </g>
+  <text x="83" y="19" text-anchor="middle" fill="#F6EDEF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">HINDI &amp; ENGLISH</text>
+</svg>
